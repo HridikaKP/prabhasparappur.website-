@@ -184,7 +184,7 @@ export default function Process() {
                         <h3 className="text-xl font-semibold mb-4">Available Programs</h3>
                         <p className="text-neutral-700 mb-6">
                             I offer various educational programs for schools, art institutions, and community groups.
-                            Each session is tailored to the audience's skill level and interests.
+                            Each session is tailored to the audience&apos;s skill level and interests.
                         </p>
                         <div className="bg-neutral-50 p-6 rounded-lg">
                             <h4 className="font-semibold mb-3">Interested in a Workshop?</h4>

@@ -7,11 +7,13 @@ import { usePathname } from 'next/navigation';
 export default function Navbar() {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const pathname = usePathname();
+    const [prevPathname, setPrevPathname] = useState(pathname);
 
     // Close mobile menu when route changes
-    useEffect(() => {
+    if (prevPathname !== pathname) {
+        setPrevPathname(pathname);
         setIsMobileMenuOpen(false);
-    }, [pathname]);
+    }
 
     // Prevent body scroll when mobile menu is open
     useEffect(() => {

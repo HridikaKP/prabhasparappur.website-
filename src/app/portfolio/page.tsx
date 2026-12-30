@@ -42,11 +42,11 @@ export default function About() {
                         <ul className="space-y-3 text-neutral-700">
                             <li className="flex gap-4">
                                 <span className="font-mono text-sm text-neutral-400 shrink-0 mt-1">2015</span>
-                                <span>"Touch The Nature" Kerala Lalithakala Akademi Art Gallery Kottakkunnu Malappuram</span>
+                                <span>&quot;Touch The Nature&quot; Kerala Lalithakala Akademi Art Gallery Kottakkunnu Malappuram</span>
                             </li>
                             <li className="flex gap-4">
                                 <span className="font-mono text-sm text-neutral-400 shrink-0 mt-1">2019</span>
-                                <span>"Touch The Nature 2" Kerala Lalithakala Akademi Art Gallery Kozhikkode</span>
+                                <span>&quot;Touch The Nature 2&quot; Kerala Lalithakala Akademi Art Gallery Kozhikkode</span>
                             </li>
                         </ul>
                     </div>
@@ -55,8 +55,8 @@ export default function About() {
                     <div className="mb-12">
                         <h3 className="text-2xl font-serif font-semibold mb-6">Honours and Awards</h3>
                         <ul className="space-y-3 text-neutral-700 list-disc list-inside">
-                            <li>International Watercolor Society Presents "Hope2022" Online Watercolor Competition Bangladesh Selected Artist</li>
-                            <li>Iwsag Santiago First World Watercolor Contest 2022-23 "Rural Marine Selection"</li>
+                            <li>International Watercolor Society Presents &quot;Hope2022&quot; Online Watercolor Competition Bangladesh Selected Artist</li>
+                            <li>Iwsag Santiago First World Watercolor Contest 2022-23 &quot;Rural Marine Selection&quot;</li>
                         </ul>
                     </div>
 
@@ -64,16 +64,16 @@ export default function About() {
                     <div className="mb-12">
                         <h3 className="text-2xl font-serif font-semibold mb-6">Participating Camps</h3>
                         <ul className="space-y-3 text-neutral-700 list-disc list-inside">
-                            <li>Kerala Lalithakala Akademi Art camp "Beyond The Huse of Malabar"Manjeri 2015</li>
+                            <li>Kerala Lalithakala Akademi Art camp &quot;Beyond The Huse of Malabar&quot;Manjeri 2015</li>
 
-                            <li>Kerala Lalithakala Akademi "Varnolsavam" Artist Commune One Day Painters Camp Malappuram</li>
-                            <li>Kerala Lalithakala Akademi "Varakootam" 4 Days Art Camp Manjeri 2018</li>
-                            <li>"Chootu"Miniature painting Camp Tiruvali 2018</li>
-                            <li>"Kozhikodan Niracharth" Art Camp Kozhikkode 2022</li>
-                            <li>"Himakom" Kerala Chitrakalaparishath Art Camp Vengra 2021</li>
+                            <li>Kerala Lalithakala Akademi &quot;Varnolsavam&quot; Artist Commune One Day Painters Camp Malappuram</li>
+                            <li>Kerala Lalithakala Akademi &quot;Varakootam&quot; 4 Days Art Camp Manjeri 2018</li>
+                            <li>&quot;Chootu&quot;Miniature painting Camp Tiruvali 2018</li>
+                            <li>&quot;Kozhikodan Niracharth&quot; Art Camp Kozhikkode 2022</li>
+                            <li>&quot;Himakom&quot; Kerala Chitrakalaparishath Art Camp Vengra 2021</li>
                             <li>KCS Panikar State Online Camp 2021 Kerala Chithrakala Parishath</li>
-                            <li>Online Camp "Artlife"by Kerala Chithrakala Parishath</li>
-                            <li>"Mazhaye"2022 Kerala Chithrakala Parishath Art Ernakulam</li>
+                            <li>Online Camp &quot;Artlife&quot;by Kerala Chithrakala Parishath</li>
+                            <li>&quot;Mazhaye&quot;2022 Kerala Chithrakala Parishath Art Ernakulam</li>
                         </ul>
                     </div>
 
@@ -83,9 +83,9 @@ export default function About() {
                         <ul className="space-y-3 text-neutral-700 list-disc list-inside">
                             <li>Group Exhibition Of Varakootam At Malappuram Kerala Lalithakala Akademi Art Gallery</li>
                             <li>Shahachithra Group Exhibition Kerala Lalithakala Akademi Art Gallery Kozhikkode</li>
-                            <li>Kerala Chithrakala Parishath "Daya 3" Malappuram</li>
+                            <li>Kerala Chithrakala Parishath &quot;Daya 3&quot; Malappuram</li>
                             <li>Keralalathikala Kala Akademi Art Gallery Thrissur</li>
-                            <li>Kerala Chithra Kalapanath "Mazhaye" State Exhibition David Hall Kochi</li>
+                            <li>Kerala Chithra Kalapanath &quot;Mazhaye&quot; State Exhibition David Hall Kochi</li>
                         </ul>
                     </div>
                 </div>

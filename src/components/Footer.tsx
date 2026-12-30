@@ -79,16 +79,3 @@ export default function Footer() {
         </footer>
     );
 }
-
-function SocialLink({ href, label }: { href: string; label: string }) {
-    return (
-        <a
-            href={href}
-            className="text-neutral-400 hover:text-white transition-colors text-sm"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            {label}
-        </a>
-    );
-}
