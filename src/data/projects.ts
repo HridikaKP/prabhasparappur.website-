@@ -1,5 +1,131 @@
 export const projects = [
     {
+        id: 27,
+        title: "Still Waters",
+        category: "Watercolor",
+        image: "/photos/misty-lake-boatman.jpg",
+        description: "A tranquil watercolor of a lone boatman gliding across a misty, mirror-like lake framed by soft green and violet hills.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 28,
+        title: "Blue Hillside Cottage",
+        category: "Watercolor",
+        image: "/photos/blue-hillside-cottage.jpg",
+        description: "A bright blue-walled cottage with a rustic tiled roof nestled on a misty green slope, approached by stone steps and a lone traveler.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 29,
+        title: "Valley After Rain",
+        category: "Watercolor",
+        image: "/photos/valley-after-rain.jpg",
+        description: "A dramatic sky breaks over mist-shrouded green hills and rain-soaked meadows as a villager walks beside cattle past a distant cottage.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 30,
+        title: "Golden Dawn by the River",
+        category: "Watercolor",
+        image: "/photos/golden-dawn-dome.jpg",
+        description: "A warm atmospheric watercolor of a grand domed monument glowing in golden mist, reflected in the river as a boatman rows through dawn light.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 31,
+        title: "Morning in the Paddy Fields",
+        category: "Watercolor",
+        image: "/photos/flooded-paddy-fields.jpg",
+        description: "Farmers tend flooded rice paddies reflecting a serene morning sky, bordered by distant coconut palms and soft blue hills.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 32,
+        title: "Twilight at the Harbor",
+        category: "Watercolor",
+        image: "/photos/purple-harbor-dome.jpg",
+        description: "Moored boats drift along shimmering twilight waters beneath a towering domed landmark painted in rich violet and umber washes.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 33,
+        title: "Before the Storm",
+        category: "Watercolor",
+        image: "/photos/stormy-shore-boats.jpg",
+        description: "Weathered fishing boats rest on wet golden sands under dramatic storm clouds while coastal birds gather along the ebbing tide.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 34,
+        title: "Deer in the Misty Grove",
+        category: "Watercolor",
+        image: "/photos/misty-woodland-deer.jpg",
+        description: "A stag and two companions pause beneath sprawling forest trees as soft lavender mist drifts across the quiet woodland clearing.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 35,
+        title: "Autumn Reflections",
+        category: "Watercolor",
+        image: "/photos/autumn-river-reflection.jpg",
+        description: "Blazing orange autumn foliage and mossy banks mirror softly in cool, tranquil river waters.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 36,
+        title: "Old Barn on the Hill",
+        category: "Watercolor",
+        image: "/photos/rustic-meadow-barn.jpg",
+        description: "A weathered timber barn with a rusted red roof overlooks golden dry grass and a wooden fence beneath a breezy summer sky.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 37,
+        title: "Overcast Meadow",
+        category: "Watercolor",
+        image: "/photos/overcast-meadow-tree.jpg",
+        description: "Moody violet clouds gather above a solitary grove and open grassy field painted with loose, expressive brushwork.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 38,
+        title: "Blue Horizon Sailboat",
+        category: "Watercolor",
+        image: "/photos/anchored-sailboat-blue.jpg",
+        description: "A tall-masted sailboat pauses on calm deep-blue waters, casting bold ink-like ripples and reflections beneath a radiant sky.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 39,
+        title: "Patchwork Paddies",
+        category: "Watercolor",
+        image: "/photos/patchwork-paddy-fields.jpg",
+        description: "An elevated view of geometric flooded rice paddies reflecting soft sky tones, stretching toward distant misty hills.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
+        id: 40,
+        title: "Quiet Village Lane",
+        category: "Watercolor",
+        image: "/photos/forest-path-cottage.jpg",
+        description: "Tall slender trees frame a winding sunlit lane leading past wooden fences and strolling villagers toward a warm rustic cottage.",
+        year: "2026",
+        tools: ["Watercolor", "Paper"]
+    },
+    {
         id: 1,
         title: "Hidden Falls",
         category: "Acrylic Painting",
